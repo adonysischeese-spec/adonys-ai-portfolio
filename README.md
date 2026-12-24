@@ -1,5 +1,7 @@
 # Adonys Gonzalez — AI Trainer & Creative Producer
 
+**Live:** https://adonys-ai.cloudroom.page · **Repo:** https://github.com/adonysischeese-spec/adonys-ai-portfolio
+
 **Hero positioning:** AI video people actually watch — millions of TikTok views, paid commissions, anime fight-scene edits, ads and short-form video. The local-first studio is the engine behind the work, not the headline.
 
 Portfolio and case studies for Adonys Gonzalez: prompt systems, AI training & evaluation, AI video production, and a ChatGPT + Telegram controlled AI production studio.
