@@ -113,3 +113,7 @@ Policy now live in capabilities and MCP instructions:
 **NEXT:** local + cloud mesh · hybrid split rendering · uploaded video → Blender animation · richer production (voice/music/captions/platform cuts)
 
 **VISION:** one studio, any style, any brief, any platform — local-first, approval-first, built by my brain + AI agents.
+
+## Why me
+
+AI helped build it — but the idea, the shaping and the oversight are mine. I direct every step, learn the code and the process as I go, adapt fast, and want to grow with a company while growing myself.

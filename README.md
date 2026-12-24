@@ -6,6 +6,12 @@
 
 > Built by brain + AI agents. I don't hand-code: I design the creative direction, write the prompts, direct the models, judge the output, and direct Codex/Claude to build and test the software.
 
+## Why me — AI helped, but the vision and oversight are mine
+
+**Yes, AI helped build it — but none of it would've been created or thought of without me.** I came up with the idea, shaped how it needed to be, made the creative and technical decisions, and oversaw every step from prompt to render to delivery.
+
+Directing the build is also how I keep **learning more about coding and the whole process** — I test, question, iterate, and adapt quickly. That makes me a solid option to bring onto a team and keep around: I can use my capabilities right away, grow with the company, and keep growing myself.
+
 ---
 
 ## The big idea
@@ -136,7 +142,8 @@ More detail: [docs/CAPABILITIES.md](docs/CAPABILITIES.md)
 - **AI training & model evaluation** — rubric scoring, ranking outputs, A/B model comparisons, content-filter/style testing, clear written feedback.
 - **AI workflow design** — ChatGPT/MCP tools, Telegram UX, one-tap approvals, cost controls, retries, alerts, dashboards.
 - **Model routing** — frontier and local models assigned by cost/capability; results always verified.
-- **Build with AI agents** — I direct Codex and Claude to write and test the code; I don't hand-code.
+- **Build with AI agents** — I direct Codex and Claude to write and test the code; I don't hand-code. Overseeing the build is how I learn the code and the process every day.
+- **Adaptability & growth** — quick learner, comfortable testing and iterating; I want to grow with the company and with myself.
 
 ---
 
