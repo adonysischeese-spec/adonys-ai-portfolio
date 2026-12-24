@@ -60,6 +60,20 @@
   p{margin:0 0 14px}
   .lead{font-size:20px;line-height:1.55;color:#2e3845;max-width:830px}
 
+  .road-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .road-col{background:var(--white);border:1px solid var(--rule);border-radius:4px;padding:20px}
+  .road-col.live{border-top:3px solid var(--navy)}
+  .road-col.now{border-top:3px solid var(--gold)}
+  .road-col.next{border-top:3px solid var(--muted)}
+  .road-col.vision{border-top:3px solid var(--ink);background:var(--navy);color:#eaf0f7}
+  .road-col .state{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:6px}
+  .road-col.live .state{color:var(--navy)}
+  .road-col.vision .state{color:#f0c57b}
+  .road-col h3{font-family:Georgia,"Times New Roman",serif;font-size:22px;line-height:1.2;margin:0 0 10px}
+  .road-col ul{padding-left:17px;margin:0;font-size:13.5px;line-height:1.55;color:#3a4450}
+  .road-col li{margin-bottom:6px}
+  .road-col.vision p{font-size:14px;line-height:1.6;color:#dbe6f2;margin:0 0 10px}
+  .road-col.vision .big{font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.35;color:#fff;margin-bottom:10px}
   .ref-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
   .ref{background:var(--white);border:1px solid var(--rule);border-radius:4px;padding:18px;display:flex;flex-direction:column;gap:6px}
   .ref .views{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--gold);font-weight:700}
@@ -128,7 +142,7 @@
     .shot img{height:360px}
     .frame video{height:460px}
     .demo-grid,.case-grid,.about-grid,.reel-grid{grid-template-columns:1fr}
-    .ref-grid{grid-template-columns:1fr 1fr}
+    .ref-grid,.road-grid{grid-template-columns:1fr 1fr}
     .steps{grid-template-columns:1fr 1fr}
     .section-head{display:block}
     .section-note{text-align:left;margin-top:8px}
@@ -137,7 +151,7 @@
   @media (max-width:560px){
     .wrap{padding:0 18px}
     h1{font-size:40px}
-    .stats .wrap,.steps,.skills-grid,.ref-grid{grid-template-columns:1fr}
+    .stats .wrap,.steps,.skills-grid,.ref-grid,.road-grid{grid-template-columns:1fr}
     .stat{padding:16px 0;border-left:none !important;padding-left:0 !important;border-top:1px solid var(--rule)}
     .stat:first-child{border-top:none}
     .frame video{height:auto;width:100%}
@@ -154,7 +168,8 @@
     <nav>
       <a href="#showcase">Reels</a>
       <a href="#work">Projects</a>
-      <a href="#system">How it works</a>
+      <a href="#system">Studio</a>
+      <a href="#roadmap">Roadmap</a>
       <a href="#skills">Skills</a>
       <a href="#about">About</a>
     </nav>
@@ -304,7 +319,7 @@
             <li>Live remote loop: VPS control room + outbound PC worker + headless Blender on the RTX 4090 rendered 451 frames for the 9-second demo in ~200s, returned as a 5.48 MB signed MP4 to Telegram and ChatGPT.</li>
             <li>Frontier and local models run like a team: GPT-6.3 Astra as lead architect, with GPT-6.2 Astra/Sol, Claude Opus 5.6, Fable 5.2, DeepSeek V4.1, Codex, Hermes and local Qwen on parallel work.</li>
           </ul>
-          <p class="caption" style="margin-top:12px"><b>Roadmap, honestly:</b> current local renderer is Blox block/toon style; Toon Studio engine checks pass but is next to wire into the one-shot compiler. Cloud/Higgsfield is tracked with provider, live quote and max cost; automatic hybrid split rendering is next.</p>
+          <p class="caption" style="margin-top:12px"><b>Built to make anything — the Blox engine is proof, not the ceiling.</b> The studio is style-agnostic: Toon Studio engine checks pass and is next to wire into the one-shot compiler, while Blender, ComfyUI, WAN, Z-Image and Higgsfield open anime, cinematic, product, 3D and uploaded-video workflows. Local-first is the default; cloud is recommended only when it clearly wins — always with provider, live quote, max cost and my approval.</p>
         </div>
 
         <div class="case wide">
@@ -328,7 +343,7 @@
           <div class="kicker">How I built it</div>
           <h2>The engine behind the work</h2>
         </div>
-        <div class="section-note">An add-on that lets any idea become finished video — built with AI coding agents, not hand-coded.</div>
+        <div class="section-note">The engine behind the work — designed to expand to any style and any brief, built with AI agents, not hand-coded.</div>
       </div>
       <p class="lead">I designed the workflow and the approval experience, then used AI coding agents to build it: a 24/7 control room on an Ubuntu VPS, an outbound worker on my home PC, a Telegram bot, and a custom ChatGPT connection. Every idea gets automatic ideas, shot direction, a shot plan and a prompt pack. Local renders run on my RTX 4090 at 0 credits; cloud is recommended only when it clearly helps — with provider, model, live quote and max cost before I approve.</p>
       <div class="steps">
@@ -371,6 +386,64 @@
     </div>
   </section>
 
+  <section id="roadmap">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">The bigger picture</div>
+          <h2>Built to make anything.</h2>
+        </div>
+        <div class="section-note">What's live, what I'm building now, and where the studio is going. Local-first is the default — not the limit.</div>
+      </div>
+      <p class="lead">One prompt should be able to become anything: an anime fight scene, a brand ad, a cinematic short, a product concept, a UGC spot, a 3D moment, an edit of footage you already have. The Blox block/toon engine is the first proven proof — not the ceiling. I'm building a style-agnostic studio where local renders come first, cloud only gets recommended when it truly wins, and every paid call waits for my approval.</p>
+      <div class="road-grid" style="margin-top:24px">
+        <div class="road-col live">
+          <div class="state">Live now · proven</div>
+          <h3>What works today</h3>
+          <ul>
+            <li>Prompt any idea from <b>ChatGPT or Telegram</b>; get automatic ideas, shot direction, a shot plan and prompt pack.</li>
+            <li>One-tap approval, queue, retry/recovery, alerts, dashboard and audit trail.</li>
+            <li>VPS control room + outbound PC worker + <b>headless Blender</b> on the RTX 4090.</li>
+            <li>Measured run: 3 shots, 9s narration, <b>451 frames, ~200s, 5.48 MB MP4, 0 credits</b>.</li>
+            <li>24/7 personal AI assistant on local Qwen 56B, 1M context, ~10s answers, Ollama fallback.</li>
+            <li><b>285 tests</b> covering queue, approvals, retries, dashboard and the live loop.</li>
+          </ul>
+        </div>
+        <div class="road-col now">
+          <div class="state">Building now</div>
+          <h3>What I'm developing</h3>
+          <ul>
+            <li><b>Multi-engine local rendering:</b> wire Toon Studio into the one-shot compiler; connect Blender, ComfyUI, WAN, Z-Image and Higgsfield adapters.</li>
+            <li><b>Style graph:</b> automatic engine/style choice from the brief — block/toon, anime, cinematic, product, 3D, realistic, social.</li>
+            <li><b>Better ideas &amp; shot direction:</b> multiple concept options, strongest shot list, hook/pacing tested before render.</li>
+            <li><b>Local quality loop:</b> AI evaluator checks framing, consistency, audio and finish before delivery.</li>
+            <li><b>Uploaded video → Blender animation:</b> send a clip, say "animate this," aim for the same motion, angle and timing.</li>
+            <li>Character/style consistency, reusable presets and richer prompt libraries.</li>
+          </ul>
+        </div>
+        <div class="road-col next">
+          <div class="state">Next on the roadmap</div>
+          <h3>Where it goes</h3>
+          <ul>
+            <li><b>Local + cloud mesh:</b> local tries first; if it can't do the style, or cloud clearly improves quality, speed or finish, the studio recommends cloud with provider, model, live quote and max cost.</li>
+            <li><b>Automatic hybrid split:</b> local base shots + cloud hero shots in one job — mixed only with my approval.</li>
+            <li><b>Any format:</b> anime, ads, promos, UGC, cinematic shorts, product spots, edits, 3D and platform-specific cuts.</li>
+            <li><b>Full production:</b> multi-shot stories, voice, music, sound design, captions, thumbnails and versions for TikTok, Shorts, Reels and YouTube.</li>
+            <li><b>More local engines:</b> faster drafts, higher-quality finals, multi-job queue, richer dashboard/API/MCP.</li>
+            <li><b>0 credits unless I approve</b> stays the rule as the studio scales.</li>
+          </ul>
+        </div>
+        <div class="road-col vision">
+          <div class="state">The vision</div>
+          <h3>Prompt anything. Get finished work.</h3>
+          <div class="big">One studio. Any style. Any brief. Any platform.</div>
+          <p>You give an idea — it proposes the best ideas, picks the strongest shot directions, builds the plan, renders local-first, and only asks for cloud when cloud wins. If local can't do it, local hands off to cloud or another engine — with my approval every time.</p>
+          <p><b>My brain</b> is the creative director: prompts, taste, shot direction, model evaluation and quality judgment. <b>AI agents</b> like Codex and Claude do the coding. The local GPU is the engine — and nothing spends without my sign-off.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="skills">
     <div class="wrap">
       <div class="section-head">
@@ -405,7 +478,7 @@
         <div class="about-copy">
           <p class="serif">“I'm 25, born and raised in Miami. I learn by doing, test everything myself, and would rather show you a working system than talk about one.”</p>
           <p>I make anime fight-scene videos and short-form edits that have pulled millions of views on TikTok, including paid commissions — and I've built a local-first studio, a 24/7 personal AI assistant, and a ChatGPT + Telegram control room behind the work. I did it by designing the creative direction, writing the prompts, judging the output, and using AI coding agents like Codex and Claude to build what I need.</p>
-          <p>I'm always learning and I'd love to grow with a company moving this field forward — as an AI trainer, prompt specialist, creative producer, or the practical AI hire who makes things actually ship.</p>
+          <p>I'm building toward a studio that can make anything you can describe — animation, ads, edits, 3D, uploaded-video animation — with local-first quality, cloud only when it truly wins, and my approval on every credit. I'm always learning and I'd love to grow with a company moving this field forward — as an AI trainer, prompt specialist, creative producer, or the practical AI hire who makes things actually ship.</p>
           <p><b>Also:</b> Florida Class G (Armed) &amp; Class D Security licenses, 5+ years in security and low-voltage tech, bilingual English/Spanish.</p>
         </div>
         <div class="about-box">

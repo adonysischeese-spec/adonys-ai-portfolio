@@ -1,104 +1,183 @@
-# Adonys Gonzalez — AI Trainer & Creative Producer
+# Adonys Gonzalez — AI Creative Producer & Studio Builder
 
-**Live:** https://adonys-ai.cloudroom.page · **Repo:** https://github.com/adonysischeese-spec/adonys-portfolio
+**I make AI video people actually watch — and I'm building a studio that can make anything prompted.**
 
-**Hero positioning:** AI video people actually watch — millions of TikTok views, paid commissions, anime fight-scene edits, ads and short-form video. The local-first studio is the engine behind the work, not the headline.
+[Live portfolio](https://adonys-ai.cloudroom.page) · [Resume PDF](assets/Adonys_Gonzalez_Resume.pdf) · adonysg24@gmail.com · Miami, FL
 
-Portfolio and case studies for Adonys Gonzalez: prompt systems, AI training & evaluation, AI video production, and a ChatGPT + Telegram controlled AI production studio.
-
-**Live portfolio:** host with `room-cli deploy /code/portfolio --name adonys-ai` (see below)  
-**Contact:** adonysg24@gmail.com · 786-583-5107 · Miami, FL  
-**Resume:** [assets/Adonys_Gonzalez_Resume.pdf](assets/Adonys_Gonzalez_Resume.pdf)
+> Built by brain + AI agents. I don't hand-code: I design the creative direction, write the prompts, direct the models, judge the output, and direct Codex/Claude to build and test the software.
 
 ---
 
-## What is in this repo
+## The big idea
 
-This is a presentation-first portfolio — no app code to maintain.
+The goal is not "one renderer that makes block-style videos." The goal is a **universal local-first AI production studio** that can make **anything you can describe** — an anime fight scene, a cinematic brand ad, a product spot, a UGC-style commercial, an original animated short, a 3D moment, or an edit of footage you already have.
 
-- `index.html` — one-page portfolio site
-- `assets/ref_levi.mp4` + `ref_levi_poster.jpg` — reference cut: Levi anime edit (23.9M views)
-- `assets/ref_arc.mp4` + `ref_arc_poster.jpg` — reference cut: ARC'TERYX AI concept (837K views)
-- `assets/Adonys_Gonzalez_Resume.pdf` — current resume
-- `README.md` — this overview
+**The Blox block/toon engine is the first proven proof — not the ceiling.** The studio is being built style-agnostic, engine-agnostic and format-agnostic:
 
----
+> Prompt anything → AI proposes the best ideas and shot directions → builds the script, shot plan and prompt pack → renders local-first on my RTX 4090 → recommends cloud only when cloud truly wins → I approve every credit → finished, platform-ready video comes back to ChatGPT and Telegram.
 
-## Featured work
-
-### 1. AJ Studios — Universal AI Production Studio
-
-A local-first AI content studio that turns a one-line brief into finished animation, edits, ads and social posts.
-
-**Pipeline:** prompt any idea (ChatGPT or Telegram) → automatic ideas, shot direction, shot plan and prompt pack → local GPU render → owner approval → final edit/delivery.
-
-**Local-first policy (live in capabilities + MCP instructions):**
-- Prefer high-quality local PC GPU renders at 0 credits.
-- Recommend cloud only when it clearly improves quality, speed or professional finish — or local cannot do the style.
-- Show provider, model, live quote and `max_cost` before asking for approval.
-- Never spend cloud credits or auto-retry paid calls without explicit owner approval.
-
-**Remote control loop (live, proven):**
-- **ChatGPT** connects through custom tools (MCP) to create, estimate, submit, track, retry and retrieve jobs.
-- **Telegram** sends one-tap approval cards (`✅ Approve & render`) plus status, retry and delivery messages.
-- **VPS control room** runs on an Ubuntu VPS; a PC worker connects outbound over Tailscale.
-- **RTX 4090** renders locally; Blender runs **headless in the background** with no window. Local renders cost 0 credits.
-- **Measured live demo:** draft → prepared 3.7s; approval → complete ~200s (voice 21s, compile 9s, Blender 451 frames 144s, encode/decode/upload 17s); 9s narration, 3 shots, 5.48 MB signed MP4, captions enabled, quality flags none.
-- **Telegram:** one-tap Approve & render / Cancel / Details / Jobs / Retry; `/video`, `/jobs`, `/approve`, `/retry`, allowed users only; alerts and status.
-- **Power:** PC stays awake on AC; display sleeps after 10 minutes; VPS queue holds jobs if PC is off; chat falls back to VPS Ollama.
-
-**Creative system:**
-- Positive-description prompts that avoid content-filter rejections.
-- Character and style consistency rules.
-- Cheap low-res test render before full quality.
-- Hardware: RTX 4090 (24 GB) · i9-13900K · 64 GB RAM.
-
-**Models used across work:**
-- Frontier/agent: GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol, Claude Opus 5.6, Claude Fable 5.2, DeepSeek V4.1 Flash, Codex, Hermes, Cloudroom.
-- Local/creative: Qwen 35B/56B (llama.cpp, Ollama), ComfyUI, WAN, Z-Image, Higgsfield, Blender.
-
-### 2. Personal AI Lab — 24/7 Personal AI Assistant
-
-- Local 56B-parameter Qwen model on llama.cpp, RTX 4090 + i9-13900K, 1M-token native context.
-- Answers in ~10 seconds with web search and tools.
-- Reachable from an Ubuntu VPS over Tailscale.
-- Automatic fallback to a small Ollama model on the VPS when the PC is off.
-- Telegram hub: allowlisted users, persona routing, web search, alerts, `/video`, `/jobs`, approvals.
-- Tuned prompts and tool permissions; compared frontier and local models head-to-head.
-- Ordered startup chain, nightly backups, owner-approval credit gate.
-
-### 3. Creative results
-
-- Anime fight-scene videos and short-form edits with **millions of views on TikTok**, including paid commission requests.
-- Universal style: animation, edits, ads, promos, social content.
-
-### Current scope (honest)
-
-- Local render engine: Blox block/toon 3D style only.
-- Toon Studio: engine checks pass, not yet wired into the one-shot video compiler.
-- Cloud/Higgsfield: tracked with provider, model, live quote and `max_cost`; paid execution waits for owner approval.
-- Hybrid local/cloud split rendering and uploaded-video-to-Blender animation are roadmap.
-
-### 4. AI Training & Evaluation
-
-- Prompt design, rubric scoring, ranking responses, A/B model comparisons.
-- Style and content-filter testing; clear written feedback.
-- Positive-description prompt libraries, persona prompts, lead-model + worker pipelines.
+Local-first is the default. Cloud is the accelerator and fallback. **Nothing spends without my approval.**
 
 ---
 
-## What Adonys does vs. what AI agents built
+## What's live now (proven, not a mockup)
 
-Adonys directs the creative and product decisions, writes and evaluates prompts, designs the workflow/approval experience, tests outputs, and uses AI coding agents (Codex, Claude) to build the technical pieces. He does not hand-code.
+| Area | Status | Proof |
+| --- | --- | --- |
+| Prompt from ChatGPT / Telegram | **Live** | Custom ChatGPT tools + Telegram bot create, estimate, submit, track, retry and retrieve jobs |
+| Automatic planning | **Live** | One idea becomes ideas, shot direction, shot plan and prompt pack |
+| One-tap owner approval | **Live** | Telegram card shows title, length, shots, engine, cost; **Approve & render**, cancel, retry, details, jobs |
+| Local-first rendering | **Live** | RTX 4090 + headless Blender on my PC; local renders cost **0 credits** |
+| Cloud cost policy | **Live** | Recommend cloud only when it clearly helps; show provider, model, live quote and max cost; never spend or auto-retry paid calls without approval |
+| 24/7 remote control | **Live** | Ubuntu VPS control room + outbound PC worker over Tailscale; queue holds jobs if PC is off |
+| Retry / recovery / ops | **Live** | Auto-requeue prepare failures, render failures return to approval with exact revision + error, stale lease recovery, alerts, dashboard, audit trail |
+| Local brain + fallback | **Live** | Qwen 56B on llama.cpp (RTX 4090, 1M-token native context, ~10s answers, web search/tools); small Ollama fallback on VPS when PC is off |
+| Tested and verified | **Live** | **285 tests** across queue, approvals, retries, dashboard and the live loop |
+| Measured run | **Proven** | 3 shots, 9s narration, **451 frames**, **~200s**, **5.48 MB** signed MP4, captions enabled, quality flags none, **0 credits** |
 
 ---
 
-## Deploy
+## Architecture at a glance
 
-```bash
-room-cli deploy /code/portfolio --name adonys-ai --public
+```mermaid
+flowchart LR
+    U[Idea / brief] --> C[ChatGPT tools or Telegram bot]
+    C --> V[VPS control room<br/>queue · approvals · dashboard · artifacts]
+    V --> A{Owner approval<br/>one tap · cost shown}
+    A -->|local job| P[Outbound PC worker<br/>Tailscale]
+    P --> G[RTX 4090 · headless Blender]
+    G --> O[Render · captions · encode · upload]
+    O --> V
+    V --> D[Finished MP4 back to<br/>Telegram + ChatGPT]
+    A -->|cloud recommended<br/>only when it clearly wins| Q[Provider + model + live quote + max cost]
+    Q --> A
+    L[Local Qwen 56B<br/>planning · prompts · QA] --> C
 ```
 
-## Local preview
+### Components
 
-Open `index.html` in any browser.
+- **ChatGPT / MCP layer** — custom tools: list capabilities, create/estimate drafts, submit, track, wait, retry, retrieve artifacts; rate limits with `Retry-After`, tenant isolation, key rotation, Bearer auth.
+- **Telegram hub** — owner-only allowlist, `/video`, `/jobs`, `/approve`, `/retry`, alerts, one-tap inline buttons, artifact delivery.
+- **VPS control room** — 24/7 queue, job states, approvals, audit trail, dashboard, signed artifact links, API; holds work when the PC is off.
+- **PC worker** — outbound connection over Tailscale, picks up local jobs, runs headless Blender on the RTX 4090 (no window opens on the desktop), reports progress.
+- **Local brain** — Qwen 35B/56B on llama.cpp + Ollama fallback; writing, planning, prompt packs, evaluation and personal assistant work.
+- **Cost guard** — owner-approval credit gate; paid calls are quoted and approved; local is preferred at 0 credits.
+
+More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+
+---
+
+## The pipeline, measured
+
+1. **Draft → prepared:** **3.7s** — idea becomes script, shot plan, style, prompt pack.
+2. **Owner approval:** Telegram card with title, shots, engine, cost; idempotent one-tap approval.
+3. **Render:** **451 frames** rendered headless in Blender on the RTX 4090 in **144s**.
+4. **Finish:** voice, compile, encode, captions, upload — approval → complete in **~200s**.
+5. **Delivery:** **5.48 MB** signed MP4 returned to Telegram and ChatGPT; quality flags none; **0 credits**.
+
+---
+
+## The bigger picture — roadmap
+
+| Phase | Status | What it delivers |
+| --- | --- | --- |
+| **1. Universal studio core** | **Live** | Prompt anything → ideas/shot direction → shot plan/prompt pack → approval → local render → delivery; remote control; cost policy; retries; tests |
+| **2. Style-agnostic local engines** | **Building now** | Wire Toon Studio into the one-shot compiler; adapters for Blender, ComfyUI, WAN, Z-Image, Higgsfield; automatic style/engine choice |
+| **3. Smarter creative direction** | **Building now** | Multiple concept options, strongest shot direction, hook/pacing checks, reusable prompt libraries, character/style consistency |
+| **4. Local quality loop** | **Building now** | AI evaluator scores framing, consistency, audio, captions and finish before a job is called done |
+| **5. Upload → Blender animation** | **Next** | Send a video, say "animate this" — mirror motion, camera angle and timing as closely as possible |
+| **6. Local + cloud mesh** | **Next** | Local tries first; local recommends cloud or another engine only when it truly wins; automatic hybrid split (local base shots + cloud hero shots); approval always |
+| **7. Full production house** | **Roadmap** | Multi-shot stories, voice, music, sound design, thumbnails, platform versions (TikTok / Shorts / Reels / YouTube), team dashboard/API |
+
+**The long-term vision:** one studio, any style, any brief, any platform. I bring the brain — creative direction, prompt systems, taste, model evaluation and quality judgment. AI agents build the software. The local GPU is the engine. Cloud is the accelerator. **The owner approves every credit.**
+
+Full detail: [docs/ROADMAP.md](docs/ROADMAP.md)
+
+---
+
+## Built to make anything
+
+The current local proof is **Blox block/toon** — a first engine, not the limit. The studio is designed to route each brief to the right engine/style:
+
+| Engine / tool | Status | What it unlocks |
+| --- | --- | --- |
+| **Blox block/toon** | **Live** | First proven local engine; block/toon 3D look |
+| **Headless Blender** | **Live in pipeline** | Frame rendering, 3D scenes, captions, encode/upload |
+| **Toon Studio** | **Checks pass, wiring next** | Toon/anime style engine for the one-shot compiler |
+| **ComfyUI / WAN / Z-Image / Higgsfield** | **Adapters next** | Anime, cinematic, image/video generation, hero shots and finish |
+| **Frontier cloud video** | **Approval-gated** | Styles or quality local can't reach yet; always quoted and owner-approved |
+| **Local Qwen 35B/56B** | **Live** | Planning, prompt packs, writing, evaluation, 24/7 assistant |
+| **Uploaded video → Blender** | **Roadmap** | Take a clip and animate/match it as closely as possible |
+| **Local + cloud hybrid split** | **Roadmap** | Best quality/cost mix per shot, still approval-first |
+
+**Formats in scope:** anime fight scenes, original animated shorts, brand ads and spec spots, product concepts, UGC-style ads, promos, edits, 3D, social posts, platform cuts.
+
+More detail: [docs/CAPABILITIES.md](docs/CAPABILITIES.md)
+
+---
+
+## Operating rules
+
+- **Local-first.** Prefer high-quality local PC GPU renders at **0 credits**.
+- **Cloud only when it clearly wins.** Recommend cloud only when it improves quality, speed or professional finish — or local cannot do the style.
+- **Full cost transparency.** Show provider, model, live quote and `max_cost` before asking.
+- **No silent spending.** Never spend cloud credits or auto-retry paid calls without explicit owner approval.
+- **High-quality local.** Better local outputs beat cheap cloud shortcuts.
+- **Local + cloud mesh.** Local hands off to cloud/other engines when needed, and the split can be automatic — but approval stays human.
+- **Background by default.** Headless renders; progress in Telegram, ChatGPT and dashboard.
+- **Verified outputs.** Retries, stale-lease recovery, quality checks, audit trail, signed artifacts.
+
+---
+
+## What I bring — the brain
+
+- **Creative direction & taste** — ideas, hooks, pacing, shot selection, story, what looks good and what gets cut.
+- **Prompt & shot systems** — style/persona libraries, consistent characters, positive-description prompts, cheap low-res tests before full quality.
+- **AI training & model evaluation** — rubric scoring, ranking outputs, A/B model comparisons, content-filter/style testing, clear written feedback.
+- **AI workflow design** — ChatGPT/MCP tools, Telegram UX, one-tap approvals, cost controls, retries, alerts, dashboards.
+- **Model routing** — frontier and local models assigned by cost/capability; results always verified.
+- **Build with AI agents** — I direct Codex and Claude to write and test the code; I don't hand-code.
+
+---
+
+## Models and tools I direct
+
+**Frontier & agent models:** GPT-6.3 Astra (lead architect) · GPT-6.2 Astra · GPT-6.2 Sol · Claude Opus 5.6 · Claude Fable 5.2 · DeepSeek V4.1 Flash · Codex · Hermes · Cloudroom
+
+**Local & creative:** Qwen 35B/56B (llama.cpp IQ4_XS) · Ollama · ComfyUI · WAN · Z-Image · Higgsfield · Blender · Blox engine
+
+**Hardware:** RTX 4090 (24 GB) · Intel i9-13900K · 64 GB RAM · 24/7 Ubuntu VPS · Tailscale
+
+More detail: [docs/PROGRESS.md](docs/PROGRESS.md)
+
+---
+
+## Reference cuts
+
+External reference videos on the original creators' accounts — brand spec spots, anime edits and AI shorts I helped finish:
+
+- **Levi Fight Edit** — 23.9M views, anime edit / effects / beat sync — [TikTok](https://www.tiktok.com/@sasukedits1234/video/7690497482677095687)
+- **ARC'TERYX AI Concept** — 837K views, Kling AI + shot direction + edit — [TikTok](https://www.tiktok.com/@kuchvisuals/video/7585604828819148054)
+- **BACK TO ME** — 3.1M views, AI short film edit/assembly — [TikTok](https://www.tiktok.com/@velia.labsx/video/7708448805351476513)
+- **Uber Spec Spot** — 5.0M views, motion design/edit — [TikTok](https://www.tiktok.com/@bymike0404/video/7626041677869763870)
+- **Giyu vs Akaza Edit** — 11.5M views, anime edit/effects — [TikTok](https://www.tiktok.com/@xmvatl/video/7627145485488278815)
+
+---
+
+## Repo map
+
+- [index.html](index.html) — live portfolio page
+- [docs/ROADMAP.md](docs/ROADMAP.md) — full roadmap, bigger picture, phases and success metrics
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — system components, flow, states, security, cost policy
+- [docs/CAPABILITIES.md](docs/CAPABILITIES.md) — capabilities, engines, styles, formats, status
+- [docs/PROGRESS.md](docs/PROGRESS.md) — progress log, milestones and measured results
+- [assets/Adonys_Gonzalez_Resume.pdf](assets/Adonys_Gonzalez_Resume.pdf) — current resume
+- [assets/ref_levi.mp4](assets/ref_levi.mp4) · [assets/ref_arc.mp4](assets/ref_arc.mp4) — reference clips
+
+---
+
+## About Adonys
+
+25, born and raised in Miami. I learn by doing, test everything myself, and would rather show you a working system than talk about one. I make AI video people actually watch — millions of views on TikTok, paid commissions, anime fight-scene edits, ads and short-form video — and I'm building the studio that can make anything prompted.
+
+**Contact:** adonysg24@gmail.com · 786-583-5107 · [adonys-ai.cloudroom.page](https://adonys-ai.cloudroom.page)
