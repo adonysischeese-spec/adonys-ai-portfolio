@@ -17,8 +17,8 @@ Portfolio and case studies for Adonys Gonzalez: prompt systems, AI training & ev
 This is a presentation-first portfolio — no app code to maintain.
 
 - `index.html` — one-page portfolio site
-- `assets/aj_demo.mp4` — real 3-shot, 9-second narrated clip produced by the live pipeline
-- `assets/aj_dashboard.png` — AJ Studios control room screenshot showing completed jobs
+- `assets/ref_levi.mp4` + `ref_levi_poster.jpg` — reference cut: Levi anime edit (23.9M views)
+- `assets/ref_arc.mp4` + `ref_arc_poster.jpg` — reference cut: ARC'TERYX AI concept (837K views)
 - `assets/Adonys_Gonzalez_Resume.pdf` — current resume
 - `README.md` — this overview
 
