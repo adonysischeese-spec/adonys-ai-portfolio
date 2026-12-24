@@ -142,8 +142,7 @@ More detail: [docs/CAPABILITIES.md](docs/CAPABILITIES.md)
 - **AI training & model evaluation** — rubric scoring, ranking outputs, A/B model comparisons, content-filter/style testing, clear written feedback.
 - **AI workflow design** — ChatGPT/MCP tools, Telegram UX, one-tap approvals, cost controls, retries, alerts, dashboards.
 - **Model routing** — frontier and local models assigned by cost/capability; results always verified.
-- **Build with AI agents** — I direct Codex and Claude to write and test the code; I don't hand-code. Overseeing the build is how I learn the code and the process every day.
-- **Adaptability & growth** — quick learner, comfortable testing and iterating; I want to grow with the company and with myself.
+- **Build with AI agents** — I direct Codex and Claude to write and test the code; I don't hand-code.
 
 ---
 

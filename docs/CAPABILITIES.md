@@ -115,4 +115,4 @@
 - **AI workflow setup** — ChatGPT/MCP tools, Telegram approvals, cost controls, queue/dashboard
 - **Local AI operations** — RTX workstation, local models, VPS fallback, backups
 
-**No hand-coding:** I design the direction and system, write the prompts, judge the output, and build with AI agents like Codex and Claude — always learning and testing. AI helped build it, but the idea, shaping and oversight are mine; directing the build is how I keep learning coding and the process, adapt fast and grow.
+**No hand-coding:** I design the direction and system, write the prompts, judge the output, and build with AI agents like Codex and Claude — always learning and testing.

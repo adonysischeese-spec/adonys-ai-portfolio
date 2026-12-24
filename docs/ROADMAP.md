@@ -171,9 +171,3 @@ I'm building the whole system around **my brain + AI agents**:
 - **Local GPU:** renders at 0 credits — the default engine.
 - **Cloud:** the accelerator and fallback — only when it clearly wins, only with my approval.
 - **The bigger goal:** a studio that turns any idea into finished work, and a skill set that grows every week: from AI video and prompt systems to training/evaluation, workflow design and local AI operations.
-
-## Why me — AI helped, direction and oversight are mine
-
-AI helped build it, but **none of it would've been created or thought of without me**. The idea, the shape of it, the creative choices, the quality bar and the oversight are mine — I direct the agents, test the output, and decide what ships.
-
-Overseeing every step is how I keep **learning coding and the process** — I ask, test, break things, fix the direction and adapt fast. Bring me onto a team and you get someone who can use these capabilities now, learn whatever the role needs, and grow with the company while growing myself.
